@@ -107,7 +107,7 @@ export default function(component) {
   const initialStatus = data?.status || "Click microphone to start"
 
   const silenceThreshold = 0.015
-  const silenceRequiredFrames = 18
+  const silenceRequiredFrames = 12
   const speechRequiredFrames = 3
   const maxDurationSeconds = 30
 
