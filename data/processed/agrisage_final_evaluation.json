@@ -1,0 +1,26 @@
+{
+    "project_name": "AgriSage",
+    "project_title": "Advanced Multilingual Agricultural RAG Assistant",
+    "languages": [
+        "English",
+        "Telugu",
+        "Hindi"
+    ],
+    "domain": "Chilli cultivation, pests and diseases",
+    "evaluation": {
+        "total_questions": 21,
+        "topic_detection_accuracy": 100.0,
+        "topic_retrieval_hit_rate": 100.0,
+        "average_topic_recall_at_k": 95.24,
+        "answer_generation_success": 100.0,
+        "language_script_pass_rate": 100.0,
+        "citation_presence_rate": 100.0
+    },
+    "limitations": [
+        "Evaluation used a small, manually prepared 21-question dataset.",
+        "Citation presence does not establish factual claim support.",
+        "Script detection does not measure translation fluency.",
+        "Gemini API may experience temporary availability and rate-limit errors.",
+        "Agricultural coverage is currently focused on chilli cultivation."
+    ]
+}

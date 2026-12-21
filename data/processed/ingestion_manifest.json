@@ -1,0 +1,20 @@
+{
+  "Horticulture-CPG-2020 page 2.pdf": {
+    "sha256": "c7c5a8e043b04817408d5d03bf01fa5946d92d9558c69054c160dfeeaa7bb047",
+    "pages": 437,
+    "chunks": 1128,
+    "processed_at": "2026-12-21T06:15:20.559674+00:00"
+  },
+  "VegetableCropsenglish_ 3.pdf": {
+    "sha256": "8b7d5529f80679eabde71c897fc6a37d97c2cc2845a7f3d6dad08727c2eac1bd",
+    "pages": 44,
+    "chunks": 104,
+    "processed_at": "2026-12-21T06:15:20.686109+00:00"
+  },
+  "chilienglish_ page one.pdf": {
+    "sha256": "245af1f37f1a6471b589145aa7d46051854385e13c2196150d4076f89bbe6f8f",
+    "pages": 2,
+    "chunks": 11,
+    "processed_at": "2026-12-21T06:15:20.706023+00:00"
+  }
+}

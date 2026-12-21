@@ -1,0 +1,109 @@
+[
+  {
+    "crop": "coconut",
+    "image_file": "coconut.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Arecales%20-%20Cocos%20nucifera%20-%2010.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "crop": "tomato",
+    "image_file": "tomato.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato%20plant%202026%20G2.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "crop": "chilli",
+    "image_file": "chilli.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Chilli%20pepper%20plant.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "crop": "rice",
+    "image_file": "rice.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Green%20rice%20sheaves%20planted%20in%20a%20paddy%20field%20with%20long%20shadows%20at%20golden%20hour%20in%20Don%20Det%20Laos.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "crop": "wheat",
+    "image_file": "wheat.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset-over-the-wheat-field-featured.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "crop": "cotton",
+    "image_file": "cotton.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Cotton%20plant%2C%20Ware%20County%2C%20GA%2C%20US.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "crop": "maize",
+    "image_file": "maize.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Maize%20plant%2007.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "crop": "banana",
+    "image_file": "banana.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana%20Plant%20with%20Developing%20Fruits%20%28Musa%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "crop": "mango",
+    "image_file": "mango.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Mango%20tree%20fruiting.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "crop": "groundnut",
+    "image_file": "groundnut.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:A%20groundnut%20plant.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "crop": "onion",
+    "image_file": "onion.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Mixed%20onions.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "crop": "potato",
+    "image_file": "potato.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+    "license": "Public domain"
+  }
+]

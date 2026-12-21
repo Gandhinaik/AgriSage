@@ -1,0 +1,9 @@
+Question,Faithfulness,Context Precision,Context Recall,Status
+What are the symptoms of broad mite infestation in chilli?,1.0,0.99999999995,1.0,Success
+What are the symptoms of whitefly attack in chilli?,1.0,0.9999999999,1.0,Success
+How does thrips damage chilli plants?,1.0,0.9999999999,1.0,Success
+How can I identify leaf curl virus in chilli plants?,0.8571428571428571,0.99999999995,1.0,Success
+What happens to chilli plants affected by Fusarium wilt?,1.0,0.9999999999,1.0,Success
+Describe the symptoms of powdery mildew in chilli.,1.0,0.99999999995,1.0,Success
+What are the symptoms of anthracnose in chilli fruits?,1.0,0.9999999999,1.0,Success
+How can powdery mildew be managed in chilli?,0.8571428571428571,0.9999999999,0.5,Success

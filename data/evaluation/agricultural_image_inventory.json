@@ -1,0 +1,118 @@
+[
+  {
+    "subject": "thrips",
+    "category": "pests",
+    "filename": "thrips.jpg",
+    "verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thysanoptera.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Not provided",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": null
+  },
+  {
+    "subject": "whitefly",
+    "category": "pests",
+    "filename": "whitefly.jpg",
+    "verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Weisse-Fliege.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Not provided",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": null
+  },
+  {
+    "subject": "fruit-borer",
+    "category": "pests",
+    "filename": "fruit-borer.jpg",
+    "verified": "No",
+    "status": "Unavailable",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Helicoverpa_armigera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "license": "Unavailable",
+    "attribution": "Unavailable"
+  },
+  {
+    "subject": "gall-midge",
+    "category": "pests",
+    "filename": "gall-midge.jpg",
+    "verified": "No",
+    "status": "Unavailable",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Fly_December_2007-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "license": "Unavailable",
+    "attribution": "Unavailable"
+  },
+  {
+    "subject": "broad-mite",
+    "category": "pests",
+    "filename": "broad-mite.jpg",
+    "verified": "No",
+    "status": "Unavailable",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Polyphagotarsonemus_latus%2C_USDA_BARC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "license": "Unavailable",
+    "attribution": "Unavailable"
+  },
+  {
+    "subject": "powdery-mildew",
+    "category": "diseases",
+    "filename": "powdery-mildew.jpg",
+    "verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:3840px-Golovinomyces_sordidus_on_Broadleaf_Plantain_-_Plantago_major_(44171864324).jpg",
+    "license": "Verify on source file page",
+    "attribution": "Not provided",
+    "license_url": null,
+    "credit": null
+  },
+  {
+    "subject": "fusarium-wilt",
+    "category": "diseases",
+    "filename": "fusarium-wilt.jpg",
+    "verified": "No",
+    "status": "Unavailable",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Fusarium_wilt_symptom_tobacco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "license": "Unavailable",
+    "attribution": "Unavailable"
+  },
+  {
+    "subject": "anthracnose",
+    "category": "diseases",
+    "filename": "anthracnose.jpg",
+    "verified": "No",
+    "status": "Unavailable",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Butternut_canker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "license": "Unavailable",
+    "attribution": "Unavailable"
+  },
+  {
+    "subject": "leaf-curl",
+    "category": "diseases",
+    "filename": "leaf-curl.jpg",
+    "verified": "No",
+    "status": "Unavailable",
+    "source_url": "https://en.wikipedia.org/wiki/Cotton%20leaf%20curl%20virus",
+    "license": "Unavailable",
+    "attribution": "Unavailable"
+  },
+  {
+    "subject": "damping-off",
+    "category": "diseases",
+    "filename": "damping-off.jpg",
+    "verified": "No",
+    "status": "Unavailable",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Pinus_taeda_seedling_damping_off_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "license": "Unavailable",
+    "attribution": "Unavailable"
+  },
+  {
+    "subject": "dieback",
+    "category": "diseases",
+    "filename": "dieback.jpg",
+    "verified": "No",
+    "status": "Unavailable",
+    "source_url": "https://en.wikipedia.org/wiki/Dieback",
+    "license": "Unavailable",
+    "attribution": "Unavailable"
+  }
+]

@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#15803D"
+backgroundColor = "#F6F8F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17251D"
+linkColor = "#15803D"
+borderColor = "#DDE6DE"
+baseRadius = "12px"
+buttonRadius = "10px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+chartCategoricalColors = ["#15803D", "#22C55E", "#65A30D", "#14532D", "#84CC16", "#A3A378", "#4D7C0F", "#BEF264"]

@@ -1,0 +1,130 @@
+[
+  {
+    "crop": "brinjal",
+    "image_file": "brinjal.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brinjal%20plant%20with%20fruits%20in%20grow%20bag.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "ginger",
+    "image_file": "ginger.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ginger%20plant%20in%20garden.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "turmeric",
+    "image_file": "turmeric.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Turmeric%20plant.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "coffee",
+    "image_file": "coffee.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yemeni%20Coffee%20Plant.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "guava",
+    "image_file": "guava.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Guava%20pink%20fruit.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "tea",
+    "image_file": "tea.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tea%20garden%20at%20Nagri%20in%20the%20Kangra%20Valley%20of%20Himachal%20Pradesh%2C%20India.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "pomegranate",
+    "image_file": "pomegranate.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sour_El_Aaz_Local_fruit_tree_pomegranate.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "artist": "Commons contributor",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "sunflower",
+    "image_file": "sunflower.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower%20sky%20backdrop.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "garlic",
+    "image_file": "garlic.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Allium%20sativum%20%28garlic%29%2C%20garlic%20plants%20with%20long%20flat%20leaves%20and%20developing%20umbels%20%28SaatPilot%29.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "sugarcane",
+    "image_file": "sugarcane.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sugarcane%20plantation%2001.jpg",
+    "license": "Verify on Commons file page",
+    "license_url": null,
+    "artist": "Not provided",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "millet",
+    "image_file": "millet.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grain%20millet%2C%20early%20grain%20fill%2C%20Tifton%2C%207-3-02.jpg",
+    "license": "Verify on Commons file page",
+    "loading_status": "Pass"
+  },
+  {
+    "crop": "ragi",
+    "image_file": "ragi.jpg",
+    "image_verified": "Yes",
+    "status": "Pass",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Finger%20Millet%20Field%20at%20Peddamunagalachedu%20Village.jpg",
+    "license": "Verify on Commons file page",
+    "loading_status": "Pass"
+  }
+]

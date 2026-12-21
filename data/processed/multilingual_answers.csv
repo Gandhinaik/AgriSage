@@ -1,0 +1,174 @@
+language,question,expected_topic,answer,sources,status,language_check,has_citation
+English,What are the symptoms of broad mite infestation in chilli?,broad_mite,"Based on the provided evidence, here are the visible symptoms and production impacts of broad mite infestation on chilli plants:
+
+**Visible Symptoms:**
+* Affected leaves curl downward along the margins and attain an inverted boat shape [S1, S2].
+* Leaf petioles become elongated [S1, S2].
+* Small leaves are serrated, giving a bunchy appearance [S1, S2].
+* Leaves turn dark grey in colour with a reduced leaf sheath [S1].
+* In severe cases, the fruit wall becomes hard and white stripes appear on the fruit [S2].
+
+**Production Impacts:**
+* Plants stop flowering [S1].
+* Results in considerable yield reduction [S1].","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 22}, {'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+English,What damage do thrips cause in chilli plants?,thrips,"Based on the provided evidence, here are the visible symptoms and production impacts caused by thrips on chilli plants:
+
+**Visible Symptoms:**
+* Young tender shoots, buds, and flowers become twisted and deformed [S1].
+* Leaves are curled upwards like a boat [S1].","[{'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+English,What are the symptoms of whitefly attack in chilli?,whitefly,"Based on the provided evidence, the visible symptoms and production impacts of a whitefly attack on chilli plants are:
+
+**Visible Symptoms:**
+* Stunting [S1]
+* Poor growth [S1]
+* Defoliation [S1]
+
+**Production Impacts:**
+* **Production impact:** Reduced yields [S1]","[{'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+English,How can I identify leaf curl virus in chilli?,leaf_curl,"Hello! I am AgriSage, your agricultural assistant.
+
+Based on the provided evidence, here is how you can identify leaf curl virus in chilli plants:
+
+**Visible Symptoms:**
+* Infected leaves are greatly reduced in size [S1, S2].
+* The plant gives a stunted look [S1, S2].
+* In advanced stages, the whole plant appears bushy, with stunted growth and fewer flowers [S1, S2].
+
+**Production Impacts:**
+* Small-sized fruits are produced with deformed seeds [S2].
+* In severe infection, complete crop failure is not uncommon [S2].","[{'source': 'chilienglish_ page one.pdf', 'page': 1}, {'source': 'VegetableCropsenglish_ 3.pdf', 'page': 22}]",Success,True,True
+English,What happens to chilli plants affected by Fusarium wilt?,fusarium_wilt,"Based on the provided source, here are the visible symptoms and production impacts on chilli plants affected by Fusarium wilt:
+
+**Visible Symptoms:**
+* Yellowing of the leaves [S1].
+* Upward and inward rolling of the leaves [S1].
+* Wilting of the plant, which initially appears in patches in low-lying or water-stagnating areas [S1].
+
+**Production Impacts:**
+* The evidence does not contain information regarding production impacts.","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 21}]",Success,True,True
+English,What are the symptoms of powdery mildew in chilli?,powdery_mildew,"Based on the provided evidence, the visible symptoms of powdery mildew in chilli plants are:
+
+* **Leaf Symptoms:**
+  * Chlorotic blotches or spots appear initially on the upper leaf surface [S1, S2].
+  * White to gray powdery growth develops on the corresponding lower leaf surface [S1, S2].
+  * The disease proceeds from older to younger leaves [S2].
+
+* **Foliage Impact:**
+  * Shedding of foliage is very prominent [S1, S2].","[{'source': 'chilienglish_ page one.pdf', 'page': 1}, {'source': 'VegetableCropsenglish_ 3.pdf', 'page': 22}]",Success,True,True
+English,What are the symptoms of anthracnose in chilli fruits?,anthracnose,"Based on the provided source, the symptoms of anthracnose on chilli fruits are:
+
+* Circular, water-soaked, and sunken spots with black margins [S1].
+* As the disease advances, the spots spread and form concentric markings that have dark fructifications [S1].","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 21}]",Success,True,True
+Telugu,మిరప పంటలో వెడల్పు పురుగు వల్ల కలిగే లక్షణాలు ఏమిటి?,broad_mite,"అగ్రిసేజ్ (AgriSage) సహాయంతో, అందించిన సమాచారం ఆధారంగా మిరప పంటలో వెడల్పు పురుగు (Broad mite) వల్ల కలిగే లక్షణాలు క్రింద ఇవ్వబడ్డాయి:
+
+**కనిపించే లక్షణాలు:**
+* ఆకులు అంచుల వెంబడి కిందికి చుట్టుకుపోయి తలక్రిందులుగా ఉన్న పడవ ఆకారంలో ఉంటాయి [S1, S2].
+* ఆకుల కాడలు (petioles) పొడవుగా మారుతాయి [S1, S2].
+* చిన్న ఆకులు రంపపు అంచులు కలిగి ఉండి గుబురుగా కనిపిస్తాయి [S1, S2].
+* ఆకులు ముదురు బూడిద రంగులోకి మారుతాయి మరియు ఆకు తొడుగు (leaf sheath) తగ్గుతుంది [S1].
+* తీవ్రమైన కేసులలో, కాయల గోడ గట్టిపడుతుంది మరియు కాయలపై తెలుపు చారలు ఏర్పడతాయి [S2].
+
+**ఉత్పత్తిపై ప్రభావాలు:**
+* మొక్కలు పూత ఆపేస్తాయి [S1].
+* దీని వలన గణనీయమైన దిగుబడి తగ్గుతుంది [S1].","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 22}, {'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Telugu,మిరప పంటలో తామర పురుగుల వల్ల కలిగే లక్షణాలు ఏమిటి?,thrips,"మిరప పంటలో తామర పురుగుల (Thrips) వల్ల కలిగే లక్షణాలు:
+
+**కనిపించే లక్షణాలు:**
+* తామర పురుగులు కణజాలాన్ని రంపంతో కోసినట్లు చేయడం వల్ల, లేత చిగుళ్లు, మొగ్గలు మరియు పూలు ముడతలు పడి, వికృత రూపం దాల్చుతాయి [S1].
+* ఆకులు పడవలాగా పైకి చుట్టుకుంటాయి [S1].","[{'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Telugu,మిరప పంటలో తెల్లదోమ వల్ల కలిగే నష్టం ఏమిటి?,whitefly,"తెల్లదోమ వల్ల మిరప పంటలో కలిగే నష్టాలు:
+
+**కనిపించే లక్షణాలు (Visible Symptoms):**
+* మొక్కలు గిడసబారడం (stunting) [S1].
+* పెరుగుదల సరిగా లేకపోవడం (poor growth) [S1].
+* ఆకులు రాలిపోవడం (defoliation) [S1].
+
+**ఉత్పత్తిపై ప్రభావాలు (Production Impacts):**
+* దిగుబడి తగ్గడం (reduced yields) [S1].","[{'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Telugu,మిరపలో ఆకు ముడత వైరస్ లక్షణాలు ఏమిటి?,leaf_curl,"మిరపలో ఆకు ముడత వైరస్ (బెగోమో వైరస్) యొక్క లక్షణాలు క్రింది విధంగా ఉంటాయి:
+
+**కనిపించే లక్షణాలు (Visible Symptoms):**
+* ఆకులు పరిమాణంలో చాలా వరకు చిన్నవిగా మారుతాయి [S1, S2].
+* ఆకు ముడత సోకడం వల్ల మొక్క కుంచించుకుపోయిన (stunted) రూపును సంతరించుకుంటుంది [S1, S2].
+* ముదిరిన దశలలో మొత్తం మొక్క పొదలాగా మారుతుంది, పెరుగుదల కుంటుపడుతుంది మరియు పూలు తక్కువగా వస్తాయి [S1, S2].
+* చిన్న పరిమాణంలో ఉన్న పండ్లు ఉత్పత్తి అవుతాయి మరియు వాటిలో వికారమైన (deformed) విత్తనాలు ఉంటాయి [S1].
+
+**ఉత్పత్తి ప్రభావాలు (Production Impacts):**
+* తీవ్రమైన ఇన్ఫెక్షన్ సోకిన సందర్భాలలో, పంట పూర్తిగా దెబ్బతినడం (complete crop failure) కూడా అసాధారణం కాదు [S1].","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 22}, {'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Telugu,మిరపలో ఫ్యూజేరియం వడలు తెగులు లక్షణాలు ఏమిటి?,fusarium_wilt,"మిరపలో ఫ్యూజేరియం వడలు (Fusarium wilt) తెగులు యొక్క లక్షణాలు:
+
+**కనిపించే లక్షణాలు:**
+* ఆకులు పసుపు రంగులోకి మారడం [S1].
+* ఆకులు పైకి మరియు లోపలికి చుట్టుకుపోవడం [S1].
+* మొక్క వాడిపోవడం [S1].
+* నీరు నిలిచే లేదా పల్లపు ప్రాంతాలలో మొదటగా వడలు తెగులు మచ్చల రూపంలో కనిపిస్తుంది [S1].
+* నీటి కాలువ ద్వారా నీటి పారుదల ద్వారా ఇది త్వరగా వ్యాపిస్తుంది [S1].","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 21}]",Success,True,True
+Telugu,మిరపలో బూడిద తెగులు లక్షణాలు ఏమిటి?,powdery_mildew,"మిరపలో బూడిద తెగులు (Powdery mildew) యొక్క లక్షణాలు:
+
+**కనిపించే లక్షణాలు:**
+* ఆకుల పైభాగంలో పచ్చదనం కోల్పోయిన మచ్చలు (chlorotic blotches లేదా spots) మొదట కనిపిస్తాయి [S1].
+* ఆకుల కింది భాగంలో తెల్లటి నుండి బూడిద రంగులో ఉండే పొడి వంటి పెరుగుదల ఏర్పడుతుంది [S1].
+* ఆకులు రాలిపోవడం చాలా స్పష్టంగా కనిపిస్తుంది [S1].","[{'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Telugu,మిరప కాయల్లో ఆంత్రాక్నోస్ లక్షణాలు ఏమిటి?,anthracnose,"మిరప కాయల్లో ఆంత్రాక్నోస్ (Anthracnose) వ్యాధి లక్షణాలు క్రింది విధంగా ఉంటాయి:
+
+**కాయలపై కనిపించే లక్షణాలు (Visible Symptoms on Fruits):**
+* కాయలపై సాధారణంగా వృత్తాకారంలో, నీటితో తడిసినట్లుగా (water-soaked) మరియు లోపలికి కుంగిన మచ్చలు ఏర్పడతాయి. ఈ మచ్చలకు నల్లటి అంచులు ఉంటాయి [S1].
+* వ్యాధి ముదిరే కొద్దీ మచ్చలు విస్తరించి, ముదురు రంగు బీజాంశాలతో కూడిన వలయాకారపు గుర్తులను (concentric markings) ఏర్పరుస్తాయి [S1].
+* ఫంగస్ కాయ తొడిమను కూడా ఆక్రమించి, కాండం వెంబడి వ్యాపించడం ద్వారా డైబ్యాక్ (dieback) లక్షణాలను కలిగిస్తుంది [S1].
+
+**ఉత్పత్తిపై ప్రభావాలు (Production Impacts):**
+* ఎక్కువ మచ్చలు ఉన్న కాయలు ముందే రాలిపోతాయి, దీనివల్ల దిగుబడిలో భారీ నష్టం జరుగుతుంది [S1].","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 21}]",Success,True,True
+Hindi,मिर्च की फसल में ब्रॉड माइट के लक्षण क्या हैं?,broad_mite,"AgriSage की ओर से, मिर्च की फसल में ब्रॉड माइट (Broad Mites) के कारण दिखने वाले लक्षण निम्नलिखित हैं:
+
+**दृश्य लक्षण (Visible Symptoms):**
+* प्रभावित पत्तियाँ किनारों से नीचे की ओर मुड़ जाती हैं और उल्टे नाव का आकार ले लेती हैं [S1, S2]।
+* पत्तियों के डंठल (petioles) लंबे हो जाते हैं [S1, S2]।
+* छोटी पत्तियाँ कटी-फटी (serrated) होती हैं, जिससे पौधे को गुच्छेदार (bunchy) रूप मिलता है [S1, S2]।
+* पत्तियाँ गहरे भूरे रंग की हो जाती हैं और पत्ती का आवरण (leaf sheath) छोटा हो जाता है [S1]।
+* गंभीर मामलों में, फल की दीवार (fruit wall) कठोर हो जाती है और फल पर सफेद धारियाँ (white stripes) दिखाई देती हैं [S2]।
+
+**उत्पादन पर प्रभाव (Production Impacts):**
+* पौधे फूल आना बंद कर देते हैं [S1]।
+* इसके परिणामस्वरूप उपज में काफी कमी (considerable yield reduction) आती है [S1]।","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 22}, {'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Hindi,मिर्च की फसल में थ्रिप्स से क्या नुकसान होता है?,thrips,"AgriSage के रूप में, आपके प्रश्न का उत्तर उपलब्ध साक्ष्य के आधार पर नीचे दिया गया है:
+
+**थ्रिप्स के कारण मिर्च की फसल में दिखने वाले लक्षण (Visible Symptoms):**
+* युवा कोमल कोंपलें (young tender shoots), कलियाँ (buds) और फूल (flowers) मुड़े हुए और विकृत (twisted, deformed) हो जाते हैं [S1]।
+* पत्तियाँ नाव की तरह ऊपर की ओर मुड़ जाती हैं (curled upwards like a boat) [S1]।","[{'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Hindi,मिर्च में सफेद मक्खी के लक्षण क्या हैं?,whitefly,"मिर्च में सफेद मक्खी (White fly) के कारण दिखने वाले लक्षण और प्रभाव निम्नलिखित हैं:
+
+**दृश्य लक्षण (Visible Symptoms):**
+* पत्तियों की निचली सतह पर निम्फ (nymphs) और वयस्क (adults) पाए जाते हैं [S1]।
+
+**उत्पादन और वृद्धि पर प्रभाव (Production and Growth Impacts):**
+* अधिक संख्या में कीटों के खाने के कारण पौधे का बौनापन (stunting), खराब विकास (poor growth), पत्तियां झड़ना (defoliation) और पैदावार में कमी (reduced yields) हो सकती है [S1]।","[{'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Hindi,मिर्च में पत्ती मरोड़ वायरस के लक्षण क्या हैं?,leaf_curl,"AgriSage की ओर से नमस्कार। मिर्च में पत्ती मरोड़ वायरस (Leaf curl virus) के लक्षण नीचे दिए गए हैं:
+
+**दृश्य लक्षण (Visible Symptoms):**
+* संक्रमित मिर्च की पत्तियां आकार में बहुत छोटी हो जाती हैं [S1]।
+* पौधे का विकास रुक जाता है जिससे वह बौना दिखाई देता है [S1]।
+* उन्नत चरणों में, पूरा पौधा bushy (झाड़ीदार) दिखाई देता है, जिसकी वृद्धि रुकी हुई होती है [S1]।
+
+**उत्पादन पर प्रभाव (Production Impacts):**
+* पौधे पर फूलों की संख्या कम हो जाती है [S1]।","[{'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Hindi,मिर्च में फ्यूजेरियम विल्ट के लक्षण क्या हैं?,fusarium_wilt,"दिए गए साक्ष्य के अनुसार, मिर्च (chilli) में फ्यूजेरियम विल्ट (Fusarium wilt) के लक्षण निम्नलिखित हैं:
+
+**दृश्य लक्षण (Visible Symptoms):**
+* पत्तियों का पीला पड़ना [S1]
+* पत्तियों का ऊपर और अंदर की ओर मुड़ना [S1]
+* पौधे का कुम्हलाना (wilting) [S1]
+* शुरुआत में पानी जमा होने वाले या निचले इलाकों (low lying areas) में धब्बों के रूप में कुम्हलाना दिखाई देना [S1]","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 21}]",Success,True,True
+Hindi,मिर्च में चूर्णिल आसिता के लक्षण क्या हैं?,powdery_mildew,"AgriSage के रूप में, यहाँ मिर्च (chilli) में चूर्णिल आसिता (Powdery mildew) के लक्षण दिए गए हैं:
+
+* **शुरुआती लक्षण:** ऊपरी पत्ती की सतह पर पीले रंग के धब्बे (chlorotic blotches or spots) दिखाई देते हैं, और इसके साथ ही निचली सतह पर सफेद से भूरे रंग की चूर्ण जैसी वृद्धि (white to gray powdery growth) होती है [S1, S2]।
+* **विकास:** यह बीमारी पुरानी पत्तियों से शुरू होकर नई पत्तियों की ओर बढ़ती है [S1]।
+* **प्रमुख प्रभाव:** पत्तियों का झड़ना (shedding of foliage) बहुत प्रमुख रूप से होता है [S1, S2]।","[{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 22}, {'source': 'chilienglish_ page one.pdf', 'page': 1}]",Success,True,True
+Hindi,मिर्च के फलों में एन्थ्रेक्नोज के लक्षण क्या हैं?,anthracnose,"नमस्ते, मैं AgriSage हूँ। उपलब्ध साक्ष्य के अनुसार मिर्च के फलों में एन्थ्रेक्नोज के लक्षण निम्नलिखित हैं:
+
+**दृश्य लक्षण (Visible Symptoms):**
+* फलों पर धब्बे आमतौर पर गोलाकार (circular), पानी से भीगे हुए (water-soaked) और काले किनारों के साथ धंसे हुए होते हैं [S1]।
+* बीमारी बढ़ने पर ये धब्बे फैल जाते हैं और गहरे फलन (dark fructifications) के साथ संकेंद्रित निशान (concentric markings) बनाते हैं [S1]।
+* कवक फल के डंठल पर भी हमला कर सकता है और तने के साथ फैलकर डाईबैक (dieback) के लक्षण पैदा कर सकता है [S1]।
+
+**उत्पादन पर प्रभाव (Production Impacts):**
+* कई धब्बों वाले फल समय से पहले झड़ जाते हैं, जिसके परिणामस्वरूप उपज में भारी नुकसान होता है [S1]।","{'source': 'VegetableCropsenglish_ 3.pdf', 'page': 21}",Success,True,True

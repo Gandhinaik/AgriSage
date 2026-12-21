@@ -1,0 +1,236 @@
+{
+  "crops": [
+    {
+      "subject": "coconut",
+      "category": "crops",
+      "filename": "coconut.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "937387ad9865064562bb3a28e878825b78c04f04e9849abd58876b65e2d47a2a"
+    },
+    {
+      "subject": "tomato",
+      "category": "crops",
+      "filename": "tomato.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "b17bbc0962c15d9de32b00a956f2ab725ad584493a4d352373ba8b0b830e4fef"
+    },
+    {
+      "subject": "chilli",
+      "category": "crops",
+      "filename": "chilli.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "8ddc485e2a85f56919da189da7bff09fe24f87899468fbbd342b3cd8b49a9246"
+    },
+    {
+      "subject": "rice",
+      "category": "crops",
+      "filename": "rice.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "c7c5aa051ef002693ce9838bcd3422de71871bc5bed09dfdda21b01cc39d3d50"
+    },
+    {
+      "subject": "wheat",
+      "category": "crops",
+      "filename": "wheat.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "31fc698b15280922f1ae214bfd74c8411ebb06deea9570c3539a865a1c284de7"
+    },
+    {
+      "subject": "cotton",
+      "category": "crops",
+      "filename": "cotton.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "b655ee4a18bbac3476b357974b5b669e7e66bc38ea548ff0170a6930d0ce45c8"
+    },
+    {
+      "subject": "maize",
+      "category": "crops",
+      "filename": "maize.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "e8089483c5d98465a559b71e4d673e4c4bf81ca62ee18d9730eb441f8ccf9de5"
+    },
+    {
+      "subject": "banana",
+      "category": "crops",
+      "filename": "banana.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "ec480d675f74be10838c3e8fdbd875a464684f492eb7a1d8327b89d9663e0f19"
+    },
+    {
+      "subject": "mango",
+      "category": "crops",
+      "filename": "mango.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "17dd84275c2a815a5ea8e62daf1d8d20c6d5d37c2da1d567d50b6287ac61f995"
+    },
+    {
+      "subject": "groundnut",
+      "category": "crops",
+      "filename": "groundnut.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "87d5bf082d7a9fa90575f625ac161c68f5ede17cc06ca12f341c05cfcce8657c"
+    },
+    {
+      "subject": "onion",
+      "category": "crops",
+      "filename": "onion.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "d1afb67ef91714a706be3501b16f6be935aa5d764bced910192d8c9a6b336d1f"
+    },
+    {
+      "subject": "potato",
+      "category": "crops",
+      "filename": "potato.jpg",
+      "exists": true,
+      "image_verified": "Yes",
+      "status": "Pass",
+      "sha256": "98f7eae4041492eaa9aa4a0d76803dec4c83f626e03b6c3ef701a29c2192eecd"
+    }
+  ],
+  "diseases_and_pests": [
+    {
+      "subject": "thrips",
+      "category": "pests",
+      "filename": "thrips.jpg",
+      "verified": "Yes",
+      "status": "Pass",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thysanoptera.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Not provided",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": null
+    },
+    {
+      "subject": "whitefly",
+      "category": "pests",
+      "filename": "whitefly.jpg",
+      "verified": "Yes",
+      "status": "Pass",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weisse-Fliege.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Not provided",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": null
+    },
+    {
+      "subject": "fruit-borer",
+      "category": "pests",
+      "filename": "fruit-borer.jpg",
+      "verified": "No",
+      "status": "Unavailable",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Helicoverpa_armigera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Unavailable",
+      "attribution": "Unavailable"
+    },
+    {
+      "subject": "gall-midge",
+      "category": "pests",
+      "filename": "gall-midge.jpg",
+      "verified": "No",
+      "status": "Unavailable",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Fly_December_2007-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Unavailable",
+      "attribution": "Unavailable"
+    },
+    {
+      "subject": "broad-mite",
+      "category": "pests",
+      "filename": "broad-mite.jpg",
+      "verified": "No",
+      "status": "Unavailable",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Polyphagotarsonemus_latus%2C_USDA_BARC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Unavailable",
+      "attribution": "Unavailable"
+    },
+    {
+      "subject": "powdery-mildew",
+      "category": "diseases",
+      "filename": "powdery-mildew.jpg",
+      "verified": "Yes",
+      "status": "Pass",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3840px-Golovinomyces_sordidus_on_Broadleaf_Plantain_-_Plantago_major_(44171864324).jpg",
+      "license": "Verify on source file page",
+      "attribution": "Not provided",
+      "license_url": null,
+      "credit": null
+    },
+    {
+      "subject": "fusarium-wilt",
+      "category": "diseases",
+      "filename": "fusarium-wilt.jpg",
+      "verified": "No",
+      "status": "Unavailable",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Fusarium_wilt_symptom_tobacco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Unavailable",
+      "attribution": "Unavailable"
+    },
+    {
+      "subject": "anthracnose",
+      "category": "diseases",
+      "filename": "anthracnose.jpg",
+      "verified": "No",
+      "status": "Unavailable",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Butternut_canker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Unavailable",
+      "attribution": "Unavailable"
+    },
+    {
+      "subject": "leaf-curl",
+      "category": "diseases",
+      "filename": "leaf-curl.jpg",
+      "verified": "No",
+      "status": "Unavailable",
+      "source_url": "https://en.wikipedia.org/wiki/Cotton%20leaf%20curl%20virus",
+      "license": "Unavailable",
+      "attribution": "Unavailable"
+    },
+    {
+      "subject": "damping-off",
+      "category": "diseases",
+      "filename": "damping-off.jpg",
+      "verified": "No",
+      "status": "Unavailable",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Pinus_taeda_seedling_damping_off_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Unavailable",
+      "attribution": "Unavailable"
+    },
+    {
+      "subject": "dieback",
+      "category": "diseases",
+      "filename": "dieback.jpg",
+      "verified": "No",
+      "status": "Unavailable",
+      "source_url": "https://en.wikipedia.org/wiki/Dieback",
+      "license": "Unavailable",
+      "attribution": "Unavailable"
+    }
+  ],
+  "summary": {
+    "crop_images_passed": 12,
+    "crop_images_failed": 0,
+    "subject_images_passed": 3,
+    "subject_images_unavailable": 8
+  }
+}

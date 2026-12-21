@@ -1,0 +1,6 @@
+Question,Hybrid Recall@5 (%),Reranked Recall@5 (%)
+broad_mite,50.0,100.0
+leaf_curl,100.0,100.0
+thrips,0.0,100.0
+fusarium_wilt,66.67,100.0
+powdery_mildew,100.0,100.0

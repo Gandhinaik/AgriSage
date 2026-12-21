@@ -1,0 +1,7 @@
+Metric,Score (%),Test Questions
+Topic Detection Accuracy,100.0,21
+Topic Retrieval Hit Rate,100.0,21
+Average Topic Recall@K,95.24,21
+Answer Generation Success Rate,100.0,21
+Language Script Pass Rate,100.0,21
+Citation Presence Rate,100.0,21

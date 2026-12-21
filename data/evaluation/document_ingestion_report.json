@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-21T06:18:51.993901+00:00",
+  "total_pdf_files": 3,
+  "processed_documents": 3,
+  "failed_documents": [],
+  "total_pages": 483,
+  "total_chunks": 1243,
+  "duplicate_chunks_skipped": 0,
+  "documents": [
+    {
+      "document_name": "Horticulture-CPG-2020 page 2.pdf",
+      "status": "processed",
+      "pages": 437,
+      "chunks": 1128
+    },
+    {
+      "document_name": "VegetableCropsenglish_ 3.pdf",
+      "status": "processed",
+      "pages": 44,
+      "chunks": 104
+    },
+    {
+      "document_name": "chilienglish_ page one.pdf",
+      "status": "processed",
+      "pages": 2,
+      "chunks": 11
+    }
+  ],
+  "categories": {
+    "General Agriculture": 428,
+    "Vegetables": 400,
+    "Medicinal Crops": 27,
+    "Fruits": 89,
+    "Oilseeds": 13,
+    "Cereals": 112,
+    "Commercial Crops": 41,
+    "Pulses": 5,
+    "Spices": 23,
+    "Plantation Crops": 105
+  },
+  "languages": {
+    "English": 1243
+  },
+  "chroma_collection": "agrisage_agriculture_v3",
+  "chroma_record_count": 1243,
+  "embedding_model": "intfloat/multilingual-e5-base"
+}

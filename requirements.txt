@@ -1,0 +1,16 @@
+google-genai>=1.0,<2
+python-dotenv>=1.0,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+pymupdf>=1.24,<2
+pypdf>=5.0,<6
+langchain-text-splitters>=0.3,<1
+sentence-transformers>=3.0,<6
+chromadb>=0.5,<2
+rank-bm25>=0.2.2,<1
+streamlit[pdf]==1.68.0
+SpeechRecognition>=3.10,<4
+gTTS>=2.5,<3
+pytesseract>=0.3.10,<1
+Pillow>=10,<13
+plotly>=6,<7

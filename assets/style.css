@@ -1,0 +1,518 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #15803D;
+    --dark: #14532D;
+    --darkest: #102B1B;
+    --soft: #DCFCE7;
+    --background: #F6F8F5;
+    --surface: #FFFFFF;
+    --text: #17251D;
+    --muted: #66756B;
+    --border: #DDE6DE;
+    --shadow: 0 12px 32px rgba(20, 83, 45, 0.055);
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+.stApp {
+    background: var(--background);
+    color: var(--text);
+}
+
+header[data-testid="stHeader"] {
+    background: rgba(246, 248, 245, 0.92);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(221, 230, 222, 0.75);
+}
+
+.block-container {
+    max-width: 1320px;
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+section[data-testid="stSidebar"] {
+    background: #FFFFFF;
+    border-right: 1px solid var(--border);
+    box-shadow: 12px 0 36px rgba(20, 83, 45, 0.025);
+}
+
+section[data-testid="stSidebar"] * {
+    color: var(--text);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 8px 22px 8px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid #EEF3EF;
+}
+
+.brand-logo {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(20, 83, 45, 0.12);
+}
+
+.brand-name {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.brand-caption {
+    max-width: 170px;
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.35;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.nav-label {
+    color: #94A3A0;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin: 6px 10px 8px 10px;
+}
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    border-radius: 10px;
+    padding: 9px 11px;
+    margin: 1px 4px;
+    transition: 180ms ease;
+}
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
+    background: linear-gradient(90deg, #EAF7EF, #F4FBF6);
+    color: var(--primary);
+    font-weight: 700;
+    box-shadow: inset 3px 0 0 var(--primary);
+}
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    background: #F5F8F5;
+}
+
+.sidebar-status {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: #F7FAF7;
+    box-shadow: 0 8px 20px rgba(20, 83, 45, 0.035);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #22C55E;
+}
+
+.page-eyebrow {
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+    margin-bottom: 5px;
+}
+
+.page-title {
+    color: var(--text);
+    font-size: clamp(28px, 3vw, 38px);
+    line-height: 1.1;
+    margin: 0 0 8px 0;
+}
+
+.page-subtitle {
+    color: var(--muted);
+    margin: 0 0 22px 0;
+}
+
+.welcome-banner {
+    position: relative;
+    overflow: hidden;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    margin: 2px 0 20px 0;
+    padding: 28px 32px;
+    border: 1px solid #D5E6D8;
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 92% 20%, rgba(190, 242, 100, 0.28), transparent 24%),
+        linear-gradient(115deg, #14532D 0%, #1F6A43 58%, #4D7C0F 100%);
+    box-shadow: 0 18px 38px rgba(20, 83, 45, 0.12);
+}
+
+.welcome-banner > div {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+}
+
+.welcome-banner span {
+    color: #DCFCE7;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.welcome-banner h2 {
+    color: white;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.12;
+    margin: 8px 0 8px 0;
+}
+
+.welcome-banner p {
+    color: #E7F1E9;
+    margin: 0;
+    font-size: 14px;
+}
+
+.date-card {
+    float: right;
+    min-width: 150px;
+    margin-top: 8px;
+    padding: 12px 15px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: white;
+    text-align: right;
+    box-shadow: 0 8px 22px rgba(20, 83, 45, 0.055);
+}
+
+.date-card span {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.date-card strong {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.metric-card {
+    min-height: 138px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    transition: 180ms ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    border-color: #C7D7CA;
+}
+
+.metric-label {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    min-height: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0.35px;
+}
+
+.metric-value {
+    color: var(--dark);
+    font-size: 30px;
+    font-weight: 800;
+    margin-top: 4px;
+}
+
+.metric-note {
+    color: #94A3B8;
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+.section-heading {
+    color: var(--text);
+    font-size: 19px;
+    font-weight: 800;
+    margin: 24px 0 12px 0;
+}
+
+.info-card,
+.source-card,
+.crop-card,
+.document-row {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.info-card {
+    min-height: 150px;
+    padding: 20px;
+}
+
+.info-card h3 {
+    color: var(--dark);
+    font-size: 16px;
+}
+
+.info-card p {
+    color: var(--muted);
+    line-height: 1.65;
+}
+
+.source-card {
+    padding: 15px;
+    margin: 8px 0;
+}
+
+.source-meta {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.crop-card {
+    min-height: 260px;
+    margin-bottom: 16px;
+    padding: 12px 12px 16px 12px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.crop-placeholder {
+    width: 78px;
+    height: 78px;
+    margin: 4px auto 12px auto;
+    border-radius: 50%;
+    background: #ECFDF5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+}
+
+.crop-placeholder.small {
+    width: 58px;
+    height: 58px;
+    font-size: 12px;
+}
+
+.subject-placeholder {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    background: #F8FAFC;
+    color: var(--muted);
+    text-align: center;
+    padding: 18px;
+}
+
+.crop-card .crop-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(221, 230, 222, 0.9);
+    display: block;
+    margin-bottom: 12px;
+}
+
+.crop-card h3 {
+    color: var(--text);
+    font-size: 16px;
+    margin: 8px 0 4px 0;
+}
+
+.crop-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.crop-count {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 9px;
+    border-radius: 999px;
+    background: #F0FDF4;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.document-row {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    padding: 14px;
+    margin: 9px 0;
+    transition: 180ms ease;
+}
+
+.document-row:hover {
+    transform: translateY(-1px);
+    border-color: #C7D7CA;
+}
+
+.document-icon {
+    min-width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #FEE2E2;
+    color: #B91C1C;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.chat-answer {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    line-height: 1.75;
+    box-shadow: var(--shadow);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.architecture {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 20px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.architecture span {
+    padding: 9px 11px;
+    border-radius: 9px;
+    background: #ECFDF5;
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.architecture b {
+    color: #94A3B8;
+}
+
+.stButton > button {
+    background: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+    border-radius: 10px;
+    font-weight: 700;
+    min-height: 42px;
+    box-shadow: 0 8px 16px rgba(21, 128, 61, 0.12);
+    transition: 180ms ease;
+}
+
+.stButton > button:hover {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(20, 83, 45, 0.18);
+}
+
+.stTextInput input,
+.stTextArea textarea {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    box-shadow: 0 4px 14px rgba(20, 83, 45, 0.025);
+}
+
+.stTextArea textarea:focus,
+.stTextInput input:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.08) !important;
+}
+
+.stSelectbox div[data-baseweb="select"] > div {
+    border-radius: 10px;
+    border-color: var(--border);
+    background: white;
+}
+
+div[data-testid="stExpander"] {
+    border: 1px solid var(--border) !important;
+    border-radius: 14px !important;
+    background: white;
+    box-shadow: 0 6px 18px rgba(20, 83, 45, 0.035);
+}
+
+div[data-testid="stExpander"] summary {
+    border-radius: 14px;
+}
+
+div[data-testid="stDataFrame"],
+div[data-testid="stPlotlyChart"] {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: white;
+    padding: 8px;
+    box-shadow: var(--shadow);
+}
+
+div[data-testid="stNotification"] {
+    border-radius: 12px;
+}
+
+@media (max-width: 700px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+    .date-card {
+        float: none;
+        text-align: left;
+    }
+    .block-container {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+    .metric-card {
+        min-height: 118px;
+        padding: 16px;
+    }
+    .metric-value {
+        font-size: 26px;
+    }
+    .crop-card .crop-image {
+        height: 210px;
+    }
+    section[data-testid="stSidebar"] {
+        min-width: 240px;
+    }
+}
