@@ -106,7 +106,7 @@ export default function(component) {
   let vadTimer = null
   const initialStatus = data?.status || "Click microphone to start"
 
-  const silenceThreshold = 0.008
+  const silenceThreshold = 0.02
   const silenceRequiredFrames = 12
   const speechRequiredFrames = 3
   const maxDurationSeconds = 30
